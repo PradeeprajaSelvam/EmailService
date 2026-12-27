@@ -4,3 +4,15 @@
 
 /.vs/EmailService/CopilotIndices/18.4.114.215
 /.vs/EmailService
+/.vs
+/EmailService.Tests/bin/Debug/net472
+/EmailService.Tests/obj
+/bin/Debug/EmailService.exe
+/bin/Debug/EmailService.pdb
+/obj/Debug/EmailService.pdb
+/obj/Debug/DesignTimeResolveAssemblyReferencesInput.cache
+/obj/Debug/EmailService.csproj.AssemblyReference.cache
+/obj/Debug/EmailService.csproj.CoreCompileInputs.cache
+/obj/Debug/EmailService.csproj.FileListAbsolute.txt
+/obj/Debug/EmailService.csproj.GenerateResource.cache
+/obj/Debug/EmailService.exe
