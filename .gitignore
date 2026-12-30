@@ -16,3 +16,5 @@
 /obj/Debug/EmailService.csproj.FileListAbsolute.txt
 /obj/Debug/EmailService.csproj.GenerateResource.cache
 /obj/Debug/EmailService.exe
+/.vs/slnx.sqlite
+/obj/Release/EmailService.csproj.AssemblyReference.cache
